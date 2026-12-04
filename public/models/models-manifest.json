@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-04T22:24:02.221Z",
+  "models": {
+    "sucre_context": {
+      "fileName": "sucre_context.glb",
+      "exists": true,
+      "gltfVersion": 2,
+      "sizeBytes": 930060,
+      "sizeMb": 0.887,
+      "meshes": 17,
+      "materials": 11,
+      "images": 9,
+      "cameras": [
+        "CAM_FACHADA",
+        "CAM_MAPA"
+      ],
+      "nodeCount": 31,
+      "sampleNodes": [
+        "CAM_FACHADA",
+        "CAM_MAPA",
+        "TGT_FACHADA",
+        "TGT_MAPA",
+        "Camaras",
+        "PIN_ARANJUEZ",
+        "PIN_EL_GUEREO",
+        "PIN_GARCILAZO",
+        "PIN_PARQUE_BOLIVAR",
+        "PIN_PLAZA_25",
+        "Exterior",
+        "PIN_PILOTO",
+        "Parcela_Piloto"
+      ],
+      "errors": []
+    },
+    "propiedad_piloto": {
+      "fileName": "propiedad_piloto.glb",
+      "exists": true,
+      "gltfVersion": 2,
+      "sizeBytes": 580204,
+      "sizeMb": 0.553,
+      "meshes": 58,
+      "materials": 18,
+      "images": 11,
+      "cameras": [
+        "CAM_COCINA",
+        "CAM_DORMITORIO",
+        "CAM_FACHADA",
+        "CAM_MAPA",
+        "CAM_PATIO",
+        "CAM_SALA",
+        "CAM_TERRAZA"
+      ],
+      "nodeCount": 81,
+      "sampleNodes": [
+        "AMB_Cocina",
+        "AMB_Dormitorio",
+        "AMB_Patio",
+        "AMB_Sala",
+        "AMB_Terraza",
+        "Ambientes",
+        "CAM_COCINA",
+        "CAM_DORMITORIO",
+        "CAM_FACHADA",
+        "CAM_MAPA",
+        "CAM_PATIO",
+        "CAM_SALA",
+        "CAM_TERRAZA",
+        "TGT_COCINA",
+        "TGT_DORMITORIO",
+        "TGT_FACHADA",
+        "TGT_MAPA",
+        "TGT_PATIO",
+        "TGT_SALA",
+        "TGT_TERRAZA",
+        "Camaras",
+        "Exterior"
+      ],
+      "errors": []
+    }
+  }
+}
